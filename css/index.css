@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(2, 88, 88);
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+    
+ 
+}
+#map { height: 180px; }
+
+#map {
+    width: 700px;
+    height: 650px;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin-right: -50%;
+    transform: translate(-50%, -50%)
+
+}
+.container{
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 15px 15px 15px 10px rgba(0, 0, 0, 0.5);
+
+}
